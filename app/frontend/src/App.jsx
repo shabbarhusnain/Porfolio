@@ -38,6 +38,15 @@ const Home = () => {
       lenis.destroy();
     };
   }, []);
+
+  // Disable right-click and text selection
+  useEffect(() => {
+    const handleContextmenu = (e) => {
+      e.preventDefault();
+    };
+    document.addEventListener('contextmenu', handleContextmenu);
+    return () => document.removeEventListener('contextmenu', handleContextmenu);
+  }, []);
   
   const scrollToTop = () => {
     lenisRef.current?.scrollTo(0, { duration: 1.5 });
