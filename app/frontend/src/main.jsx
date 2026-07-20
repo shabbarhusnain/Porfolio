@@ -1,4 +1,5 @@
 import React from 'react'
+import "./firebase"; // Import and initialize Firebase
 import ReactDOM from 'react-dom/client'
 import App from './App.jsx' // Ensure this points to App.jsx
 import './index.css'
