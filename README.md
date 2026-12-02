@@ -52,10 +52,15 @@ To run this project locally, follow these steps:
     ```bash
     npm run dev
     ```
-
+ 
 5.  **Open in browser:**
-    Open http://localhost:5173 to view the portfolio in your browser. The page will automatically reload if you make any changes to the source files.
+    Open http://localhost:5173 to view the portfolio in your browser.
+    The page will automatically reload if you make any changes to the source files.
 
+7.  **for redeploy:** on firebase.
+    ```bash
+    npx firebase-tools deploy 
+    ```
 ##  How to Update Your Portfolio
 
 All the content on the website (your bio, skills, projects, etc.) is managed from a single file.
