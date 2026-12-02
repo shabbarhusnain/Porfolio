@@ -1,5 +1,5 @@
 # Shabbar Husnain — Software Engineer Portfolio
-
+https://shabbarportfolio.web.app/
 This repository contains the source for my responsive software engineering portfolio. It presents selected projects, technical skills, education, and contact links as a lightweight React single-page application hosted as a static site.
 
 ## ✨ Key Features
