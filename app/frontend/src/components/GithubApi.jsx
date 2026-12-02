@@ -70,6 +70,8 @@ function Github() {
               {/* Description */}
               <p className="text-sm text-neutral-500 leading-relaxed line-clamp-2 mb-6">
                 {repo.description || 'No description provided.'}
+              </p><p className="text-sm text-neutral-500 hover:text-emerald-900 leading-relaxed line-clamp-2 mb-2">
+                <a href={repo.homepage }>{repo.homepage || 'No demo url.'}</a>
               </p>
             </div>
 
